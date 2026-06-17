@@ -1,4 +1,4 @@
-# w-popularity-parser-marketmaker-auth
+# marketmaker-auth-auto
 
 Tracks the registered-user count of [auth.marketmaker.cc](https://auth.marketmaker.cc) — a project-level "audience" metric for w_popularity.
 
@@ -21,7 +21,7 @@ number, not a posting account.
 ## Usage
 
 ```go
-import parser "github.com/suenot/w-popularity-parser-marketmaker-auth"
+import parser "github.com/suenot/marketmaker-auth-auto"
 
 p := parser.New(parser.Config{})
 snap, err := p.FetchChannel(ctx, "marketmaker")

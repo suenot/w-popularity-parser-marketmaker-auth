@@ -1,5 +1,5 @@
-module github.com/suenot/w-popularity-parser-marketmaker-auth
+module github.com/suenot/marketmaker-auth-auto
 
 go 1.23
 
-require github.com/suenot/w-popularity-shared v0.0.0-20260520002435-b0956a1da1dd
+require github.com/suenot/socials-auto v0.0.0-20260617143605-3f3b401c45a1

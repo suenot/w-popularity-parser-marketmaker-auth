@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	shared "github.com/suenot/w-popularity-shared"
+	shared "github.com/suenot/socials-auto"
 )
 
 func TestFetchChannel_Happy(t *testing.T) {
